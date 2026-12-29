@@ -40,6 +40,12 @@ Este repositório é público e está ligado ao site. Nunca guardes aqui dados d
 8. Escrever o texto da publicação e a chamada para ação, adaptados a cada rede.
 9. Ver fotogramas do resultado e confirmar o texto (ortografia, cortes, margens) e o som antes de entregar.
 10. Enviar o vídeo à Locadia para aprovação.
+11. Terminar **todos** os vídeos (Reels, histórias, episódios) com a assinatura animada da Locadia, com voz quando fizer sentido: foto do site sem alterações, "Locadia Cruz", "Consultora de beleza independente Mary Kay", "Segue-me para mais dicas!" e "WhatsApp 961 434 567". Dura cerca de 6 segundos.
+
+## Formato: vídeos animados, não cartazes (pedido da Locadia, 29/12/2026)
+
+- Não criar nem propor cartazes ou imagens paradas para as publicações. Usar sempre vídeo animado.
+- Estilo que ela aprovou: personagem com braços e mãos a fazer os gestos como uma pessoa, a voz da Locadia, palavras a aparecer com a voz e uma ação forte nos primeiros 3 segundos. Modelo: `publicacoes/vais-dormir-assim.mp4`.
 
 ## Estratégia
 
