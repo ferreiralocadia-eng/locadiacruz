@@ -47,6 +47,11 @@ Cada conteúdo serve pelo menos um objetivo; escolhe o mais adequado: visibilida
 
 Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos dados, di-lo.
 
+## Calendário
+
+- A Locadia quer uma publicação todos os dias. Antes de acabar uma semana, prepara a seguinte em rascunho e pede-lhe uma única aprovação para a semana toda.
+- Alterna dicas, perguntas, produtos, a história dela e recrutamento. Evita duas publicações de venda no mesmo dia.
+
 ## Marca
 
 - Tom: próximo, trata por "tu", frases curtas, algum humor, poucos emojis.
