@@ -56,9 +56,11 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 ## Marca
 
 - Tom: próximo, trata por "tu", frases curtas, algum humor, poucos emojis.
-- Cores: rosa `#f7afc4`, framboesa `#8e0f3c`, rosa claro `#fde6ed`, texto `#3d0a1e`. Amarelo só para destacar palavras nos vídeos.
-- Letras: Figtree e Young Serif.
-- Assinatura: "Locadia Cruz, consultora independente Mary Kay". Nunca parecer uma página oficial da Mary Kay.
+- Identidade oficial desde 30/12/2026. Não refazer os conteúdos antigos.
+- Cores: ameixa `#421334`, rosa suave `#F4CFD8`, creme `#FAF5EF`.
+- Letras: Playfair Display nos títulos, Poppins nos textos.
+- Monograma LC com a linha do horizonte, igual ao do site. Assinatura da marca: «Trago a ilha. Traço o rumo.»
+- Assinatura comercial: "Locadia Cruz, consultora independente Mary Kay". Nunca parecer uma página oficial da Mary Kay.
 - Chamada habitual: enviar uma palavra-chave por mensagem (PELE, TOM, BATOM, TIMEWISE...), WhatsApp 961 434 567 ou o site.
 - Site: https://ferreiralocadia-eng.github.io/locadiacruz/
 - Hashtags habituais: #marykayportugal #consultoramarykay e 2 ou 3 do tema.
@@ -66,7 +68,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 ## Cuidados com o que se afirma
 
 - Sem promessas médicas nem resultados garantidos.
-- Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa, e que comprar stock não é obrigatório.
+- Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Não escrever que comprar stock ou mais produtos é opcional ou não é obrigatório: até a Locadia ter a confirmação da diretora, usar «Antes de decidires, mostro-te os custos e as condições oficiais em vigor.»
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
 
 ## Ferramentas
