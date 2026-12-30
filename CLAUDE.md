@@ -58,6 +58,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Tom: próximo, trata por "tu", frases curtas, algum humor, poucos emojis.
 - Identidade oficial desde 30/12/2026. Não refazer os conteúdos antigos.
 - Cores: ameixa `#421334`, rosa suave `#F4CFD8`, creme `#FAF5EF`.
+- Fundos (escolha da Locadia, 30/12/2026): creme nos espaços grandes, como o site e a capa do Facebook, com letras e logo em ameixa. Ameixa nos pequenos, como destaques e botões. O site é sempre claro, também em modo escuro.
 - Letras: Playfair Display nos títulos, Poppins nos textos.
 - Monograma LC com a linha do horizonte, igual ao do site. Assinatura da marca: «Trago a ilha. Traço o rumo.»
 - Assinatura comercial: "Locadia Cruz, consultora independente Mary Kay". Nunca parecer uma página oficial da Mary Kay.
