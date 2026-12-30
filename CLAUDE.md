@@ -46,6 +46,7 @@ Este repositório é público e está ligado ao site. Nunca guardes aqui dados d
 
 - Não criar nem propor cartazes ou imagens paradas para as publicações. Usar sempre vídeo animado.
 - Estilo que ela aprovou: personagem com braços e mãos a fazer os gestos como uma pessoa, a voz da Locadia, palavras a aparecer com a voz e uma ação forte nos primeiros 3 segundos. Modelo: `publicacoes/vais-dormir-assim.mp4`.
+- Vídeos de produtos (pedido da Locadia, 30/12/2026): mostrar sempre imagens reais dos produtos, vários e em movimento (a voar, a saltar, a textura, a embalagem), para o vídeo ser difícil de ignorar. Buscar as fotografias na página do produto em marykay.pt, recortar o fundo e não alterar a cor nem a embalagem. O produto anunciado é a estrela; os outros são apoio. Os produtos nunca tapam o rosto dela. Modelo: `publicacoes/blush-em-stick.mp4`.
 
 ## Estratégia
 
