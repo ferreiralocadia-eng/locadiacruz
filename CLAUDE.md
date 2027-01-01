@@ -71,6 +71,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Sem promessas médicas nem resultados garantidos.
 - Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Confirmado pela diretora da Locadia (01/01/2027): para iniciar a atividade basta o kit de iniciação; entrar com um nível de produtos não é obrigatório. Pode dizer-se «Para começares, basta o kit.» Esta confirmação é só sobre o início: não afirmar nada sobre encomendas mínimas para continuar ativa, prazos ou devoluções sem confirmar, e mostrar sempre as condições oficiais em vigor.
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
+- Dicas, necessidades e rotinas do site (correção da Locadia, 01/01/2027): a linha tem de estar completa e pela ordem oficial. TimeWise de manhã: leite de limpeza, Hidratante Antioxidante, loção de dia FPS 30 e creme de olhos. À noite: leite de limpeza, loção de noite, hidratante e creme de olhos. A loção de dia é proteção e não substitui o hidratante. Clear Proof inclui a Máscara de Carvão. Confirmar tudo no site oficial, também pela pesquisa: há produtos à venda que não aparecem nas listas por categoria.
 - Preços no site (pedido da Locadia, 01/01/2027): mostrar os preços de venda recomendados do site oficial da Mary Kay Portugal (`PR` e `PD` em `index.html`) e as promoções que lá aparecem (`PROMO`). Nunca usar os preços do site americano, que são em dólares e para outro mercado.
 
 ## Ferramentas
