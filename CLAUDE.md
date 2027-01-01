@@ -71,6 +71,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Sem promessas médicas nem resultados garantidos.
 - Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Confirmado pela diretora da Locadia (01/01/2027): para iniciar a atividade basta o kit de iniciação; entrar com um nível de produtos não é obrigatório. Pode dizer-se «Para começares, basta o kit.» Esta confirmação é só sobre o início: não afirmar nada sobre encomendas mínimas para continuar ativa, prazos ou devoluções sem confirmar, e mostrar sempre as condições oficiais em vigor.
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
+- Preços no site (pedido da Locadia, 01/01/2027): mostrar os preços de venda recomendados do site oficial da Mary Kay Portugal (`PR` e `PD` em `index.html`) e as promoções que lá aparecem (`PROMO`). Nunca usar os preços do site americano, que são em dólares e para outro mercado.
 
 ## Ferramentas
 
