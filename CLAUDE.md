@@ -69,7 +69,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 ## Cuidados com o que se afirma
 
 - Sem promessas médicas nem resultados garantidos.
-- Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Não escrever que comprar stock ou mais produtos é opcional ou não é obrigatório: até a Locadia ter a confirmação da diretora, usar «Antes de decidires, mostro-te os custos e as condições oficiais em vigor.»
+- Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Confirmado pela diretora da Locadia (01/01/2027): para iniciar a atividade basta o kit de iniciação; entrar com um nível de produtos não é obrigatório. Pode dizer-se «Para começares, basta o kit.» Esta confirmação é só sobre o início: não afirmar nada sobre encomendas mínimas para continuar ativa, prazos ou devoluções sem confirmar, e mostrar sempre as condições oficiais em vigor.
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
 
 ## Ferramentas
