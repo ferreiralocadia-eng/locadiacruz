@@ -64,6 +64,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Assinatura comercial: "Locadia Cruz, consultora independente Mary Kay". Nunca parecer uma página oficial da Mary Kay.
 - Chamada habitual: enviar uma palavra-chave por mensagem (PELE, TOM, BATOM, TIMEWISE...), WhatsApp 961 434 567 ou o site.
 - Site: https://locadiacruz.pt/
+- Domínio próprio desde 02/01/2027 e app instalável: não apagar `CNAME`, `manifest.webmanifest`, `sw.js`, `robots.txt`, `sitemap.xml` nem os ícones `app-*.png`.
 - Hashtags habituais: #marykayportugal #consultoramarykay e 2 ou 3 do tema.
 
 ## Cuidados com o que se afirma

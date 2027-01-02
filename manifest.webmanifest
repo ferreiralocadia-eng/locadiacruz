@@ -1,0 +1,30 @@
+{
+ "id": "/",
+ "name": "Locadia Cruz, consultora independente Mary Kay",
+ "short_name": "Locadia Cruz",
+ "description": "Cuidados de pele e maquilhagem, escolhidos contigo.",
+ "lang": "pt-PT",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#faf5ef",
+ "theme_color": "#faf5ef",
+ "icons": [
+  {
+   "src": "app-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "app-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "app-512-m.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
