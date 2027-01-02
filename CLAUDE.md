@@ -63,7 +63,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Monograma LC com a linha do horizonte, igual ao do site. Assinatura da marca: «Trago a ilha. Traço o rumo.»
 - Assinatura comercial: "Locadia Cruz, consultora independente Mary Kay". Nunca parecer uma página oficial da Mary Kay.
 - Chamada habitual: enviar uma palavra-chave por mensagem (PELE, TOM, BATOM, TIMEWISE...), WhatsApp 961 434 567 ou o site.
-- Site: https://ferreiralocadia-eng.github.io/locadiacruz/
+- Site: https://locadiacruz.pt/
 - Hashtags habituais: #marykayportugal #consultoramarykay e 2 ou 3 do tema.
 
 ## Cuidados com o que se afirma
