@@ -73,6 +73,7 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
 - Dicas, necessidades e rotinas do site (correção da Locadia, 01/01/2027): a linha tem de estar completa e pela ordem oficial. TimeWise de manhã: leite de limpeza, Hidratante Antioxidante, loção de dia FPS 30 e creme de olhos. À noite: leite de limpeza, loção de noite, hidratante e creme de olhos. A loção de dia é proteção e não substitui o hidratante. Clear Proof inclui a Máscara de Carvão. Confirmar tudo no site oficial, também pela pesquisa: há produtos à venda que não aparecem nas listas por categoria.
 - Descrições curtas dos produtos (`DS` em `index.html`): só o que a página oficial do produto diz, por palavras nossas, sem percentagens nem durações. Um produto novo de maquilhagem ou perfume leva sempre descrição, preço e foto.
+- «Tenho em casa» (pedido da Locadia, 02/01/2027): os produtos da lista `CASA` em `index.html` são os que ela tem para vender. Ficam sempre visíveis, mesmo que o site oficial diga que estão indisponíveis: a atualização diária não os esconde nem os põe em `FORA`. O preço é o da página oficial do produto. Só ela diz o que entra e o que sai desta lista.
 - Preços no site (pedido da Locadia, 01/01/2027): mostrar os preços de venda recomendados do site oficial da Mary Kay Portugal (`PR` e `PD` em `index.html`) e as promoções que lá aparecem (`PROMO`). Nunca usar os preços do site americano, que são em dólares e para outro mercado.
 
 ## Ferramentas
