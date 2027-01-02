@@ -89,5 +89,5 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
   - `FI` é a ficha de cada produto (para que serve, benefícios, como usar, ingredientes, atenção). Um produto novo leva sempre ficha, com as mesmas regras de `DS`. `NV` são as novidades do site oficial. `FAV` são os favoritos da Locadia: só ela os muda.
   - Os endereços antigos `?p=nome&cor=cor` continuam a funcionar.
   - Não há programas dentro do HTML (`onclick`, `onerror`, `<script>` com código): a proteção do site bloqueia-os.
-- `teste/`: cópia do site com a encomenda completa (morada, código postal e pagamento). Usa o mesmo `catalogo.js` e `site.js`. Essa parte só passa para o site verdadeiro quando a diretora da Locadia confirmar que ela pode receber encomendas assim.
+- Encomenda no site com morada, código postal (sugerido pelo serviço gratuito geoapi.pt) e forma de pagamento: confirmada pela diretora da Locadia em 02/01/2027, segundo a Locadia. `teste/` só encaminha para o site; pode voltar a servir para experimentar mudanças grandes.
 - Pagamento (pedido da Locadia, 02/01/2027): só MB Way ou transferência. O NIB nunca se põe no site.
