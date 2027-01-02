@@ -73,9 +73,9 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - Recrutamento: não prometer ganhos. Dizer que dependem das vendas e do trabalho de cada pessoa. Confirmado pela diretora da Locadia (01/01/2027): para iniciar a atividade basta o kit de iniciação; entrar com um nível de produtos não é obrigatório. Pode dizer-se «Para começares, basta o kit.» Esta confirmação é só sobre o início: não afirmar nada sobre encomendas mínimas para continuar ativa, prazos ou devoluções sem confirmar, e mostrar sempre as condições oficiais em vigor.
 - Confirmar preços, stock e detalhes dos produtos antes de os anunciar.
 - Dicas, necessidades e rotinas do site (correção da Locadia, 01/01/2027): a linha tem de estar completa e pela ordem oficial. TimeWise de manhã: leite de limpeza, Hidratante Antioxidante, loção de dia FPS 30 e creme de olhos. À noite: leite de limpeza, loção de noite, hidratante e creme de olhos. A loção de dia é proteção e não substitui o hidratante. Clear Proof inclui a Máscara de Carvão. Confirmar tudo no site oficial, também pela pesquisa: há produtos à venda que não aparecem nas listas por categoria.
-- Descrições curtas dos produtos (`DS` em `index.html`): só o que a página oficial do produto diz, por palavras nossas, sem percentagens nem durações. Um produto novo de maquilhagem ou perfume leva sempre descrição, preço e foto.
-- Não criar no site uma secção nem etiquetas «Tenho em casa» (decisão da Locadia, 02/01/2027). Os produtos da lista `CASA` em `index.html` aparecem só nas categorias normais e ficam sempre visíveis, mesmo que o site oficial diga que estão indisponíveis: a atualização diária não os esconde nem os põe em `FORA`. O preço é o da página oficial do produto. Só ela diz o que entra e o que sai desta lista.
-- Preços no site (pedido da Locadia, 01/01/2027): mostrar os preços de venda recomendados do site oficial da Mary Kay Portugal (`PR` e `PD` em `index.html`) e as promoções que lá aparecem (`PROMO`). Nunca usar os preços do site americano, que são em dólares e para outro mercado.
+- Descrições curtas dos produtos (`DS` em `catalogo.js`): só o que a página oficial do produto diz, por palavras nossas, sem percentagens nem durações. Um produto novo de maquilhagem ou perfume leva sempre descrição, preço e foto.
+- Não criar no site uma secção nem etiquetas «Tenho em casa» (decisão da Locadia, 02/01/2027). Os produtos da lista `CASA` em `catalogo.js` aparecem só nas categorias normais e ficam sempre visíveis, mesmo que o site oficial diga que estão indisponíveis: a atualização diária não os esconde nem os põe em `FORA`. O preço é o da página oficial do produto. Só ela diz o que entra e o que sai desta lista.
+- Preços no site (pedido da Locadia, 01/01/2027): mostrar os preços de venda recomendados do site oficial da Mary Kay Portugal (`PR` e `PD` em `catalogo.js`) e as promoções que lá aparecem (`PROMO`). Nunca usar os preços do site americano, que são em dólares e para outro mercado.
 
 ## Ferramentas
 
@@ -83,4 +83,11 @@ Usa dados reais do Metricool para decidir temas e horas. Se ainda houver poucos 
 - **ElevenLabs**: voz, transcrição, música e efeitos. Gasta créditos: pedir acordo antes de gerar vídeo ou várias imagens.
 - **Canva**: imagens e designs editáveis.
 - **Metricool**: rascunhos, calendário e resultados (fuso horário Europe/Lisbon). Antes de propor uma data, ver o que já está agendado e confirmar que a rede está ligada.
-- `publicacoes/`: vídeos e imagens finais. `index.html`: o site.
+- `publicacoes/`: vídeos e imagens finais.
+- Site novo desde 02/01/2027, em três ficheiros: `index.html` (páginas e aspeto), `catalogo.js` (tudo o que muda na Mary Kay) e `site.js` (funcionamento).
+  - **As constantes `K`, `FORA`, `CASA`, `DS`, `PD`, `PROMO`, `PR`, `F`, `RC`, `RQ`, `N` e `DI` passaram de `index.html` para `catalogo.js`.** Se uma tarefa antiga disser para as mudar em `index.html`, muda-as em `catalogo.js` e confirma a publicação comparando https://locadiacruz.pt/catalogo.js com esse ficheiro.
+  - `FI` é a ficha de cada produto (para que serve, benefícios, como usar, ingredientes, atenção). Um produto novo leva sempre ficha, com as mesmas regras de `DS`. `NV` são as novidades do site oficial. `FAV` são os favoritos da Locadia: só ela os muda.
+  - Os endereços antigos `?p=nome&cor=cor` continuam a funcionar.
+  - Não há programas dentro do HTML (`onclick`, `onerror`, `<script>` com código): a proteção do site bloqueia-os.
+- `teste/`: cópia do site com a encomenda completa (morada, código postal e pagamento). Usa o mesmo `catalogo.js` e `site.js`. Essa parte só passa para o site verdadeiro quando a diretora da Locadia confirmar que ela pode receber encomendas assim.
+- Pagamento (pedido da Locadia, 02/01/2027): só MB Way ou transferência. O NIB nunca se põe no site.
