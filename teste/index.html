@@ -148,6 +148,9 @@ footer{margin-top:24px;background:var(--rosa);padding:10px 0 34px;font-size:14px
 #aviso{position:fixed;z-index:40;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,30px);display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);width:max-content;padding:6px 8px 6px 20px;border-radius:99px;background:var(--deep);color:#fff;font-size:14.5px;font-weight:600;opacity:0;visibility:hidden;transition:.25s}#aviso.on{opacity:1;visibility:visible;transform:translate(-50%,0)}#aviso a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;background:var(--rosa);color:var(--deep);text-decoration:none;white-space:nowrap}@media(min-width:900px){#aviso{bottom:28px}}
 @media(prefers-reduced-motion:no-preference){::view-transition-old(root){animation:sai .14s ease-in both}::view-transition-new(root){animation:entra .26s ease-out both}::view-transition-group(foto){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}@keyframes sai{to{opacity:0}}@keyframes entra{from{opacity:0}}.qt.pu{animation:pu .4s}@keyframes pu{50%{transform:scale(1.5)}}}
 @media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}*{transition:none!important}}
+
+/* Números em Poppins, para os preços se lerem bem */
+.tot b,.prod .pr .pv b,.kitp b,.lvs .price b{font-family:Poppins,sans-serif;font-weight:700;font-size:27px;letter-spacing:-.01em}.kitp b{font-size:32px}.tel{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(30px,8vw,46px)}.passos li::before{font-family:Poppins,sans-serif;font-size:16px}
 </style></head><body>
 <a class="salto" href="#conteudo">Saltar para o conteúdo</a>
 <p class="teste">Versão de teste. O site em uso é <a href="/">locadiacruz.pt</a></p>
