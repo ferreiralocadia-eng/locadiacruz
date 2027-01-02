@@ -220,7 +220,7 @@ const K=[
 // Fora de venda no site oficial: ficam escondidos, sem apagar nada. Escreve 'Produto' ou 'Produto|cor', com o nome igual ao de K. Para voltar a mostrar, tira da lista.
 const FORA=new Set(['CC Cream FPS 15']),CO={};
 // Produtos que a Locadia pediu para manter visíveis, mesmo que o site oficial diga que não estão disponíveis ou que estejam em FORA. Só ela decide quando saem.
-const CASA=new Set(['Kit para Sobrancelhas, Brunette','Máscara Lash Love, preto','Pincel Compacto para Blush']);
+const CASA=new Set(['Conjunto TimeWise Repair Volu-Firm','Kit para Sobrancelhas, Brunette','Máscara Lash Love, preto','Pincel Compacto para Blush']);
 K.forEach(k=>{k[4].forEach(z=>{z[1]=z[1].filter(p=>{if(FORA.has(p[0])&&!CASA.has(p[0]))return false;if(!p[1])return true;const c=CO[p[0]]=p[1].split('|');p[1]=c.filter(y=>!FORA.has(p[0]+'|'+y)).join('|');return!!p[1]})});k[4]=k[4].filter(z=>z[1].length)});for(let i=K.length;i--;)if(!K[i][4].length)K.splice(i,1);
 // O que é cada produto, em poucas palavras, a partir das páginas oficiais. Aparece na lista e na vista ampliada.
 const DS={"Máscara Lash Love, preto": "Define, separa e dá volume, com acabamento natural. Resistente à água.",
